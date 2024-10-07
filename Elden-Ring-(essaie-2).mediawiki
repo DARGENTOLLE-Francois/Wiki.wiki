@@ -51,5 +51,5 @@ Voici les boss les plus connus :
 {|! Magie |Descriptifs |
 |-------|-------------|
 |!Sceaux |Obtenables après la mort d'un ennemi permet de lancer un sort ou de s'améliorer (avec ou sans cooldown|
-|!Incantations | Proche des Sceaux mais permet seulement de lancer un sort (avec cooldown)|}
+|!Incantations |Proche des Sceaux mais permet seulement de lancer un sort (avec cooldown)|}
 Certains saut et incantations se 
