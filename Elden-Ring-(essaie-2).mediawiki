@@ -29,4 +29,9 @@ Le jeu s’appuie sur une solide trame narrative et est ponctué de combats cont
 # Fouet
 # Poings
 # Lance
+# Sceptre magique
 :::::::: Et encore pleins d'autres armes disponible passant d'une bouteille de parfum à une faux !
+----
+===== '''Boss du jeu''' =====
+Les boss dans ce jeu sont déblocable et accessible à n'importe quelle moment dans le jeu permettant de pouvoir choisir qui affronter et quand. Comme pour les monstres, les boss peuvent lâcher (en fonction de leur taux d'obtention) des compétences équipable par le joueur lui permettant de personnalisé son style de combat.
+::On a près de 28 boss et près de 38 mini-boss. Voici les boss les plus connus : 
