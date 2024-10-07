@@ -1,4 +1,4 @@
-== <u>'''Elden Ring ''</u> == 
+== <u>'''Elden Ring '''</u> == 
 
 : '''Elden Ring''' est un [[jeu vidéo]] d'action-RPG développé par [[FromSoftware]] et édité par [[Bandai Namco Entertainment]], issu de la collaboration entre le créateur de jeux vidéo [[Hidetaka Miyazaki]] et l'écrivain [[George R. R. Martin]]. Il sort le ''25 février 2022'' sur [[PlayStation 4]], [[PlayStation 5]], [[Xbox One]], [[Xbox Series]] et [[Windows]].
 
