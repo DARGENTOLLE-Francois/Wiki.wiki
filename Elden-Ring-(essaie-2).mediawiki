@@ -46,3 +46,10 @@ Voici les boss les plus connus :
 [[https://static0.gamerantimages.com/wordpress/wp-content/uploads/2022/04/elden-ring-radahn-fight-feature.jpg]]
 # Rennala, reine de de la pleine lune
 [[https://static.actugaming.net/media/2022/03/elden-ring-guide-227.jpg]]
+----
+==='''Types de Magie'''===
+| Magie | Descriptifs |
+|-------|-------------|
+|Sceaux |Obtenables après la mort d'un ennemi permet de lancer un sort ou de s'améliorer (avec ou sans cooldown|
+|Incantations | Proche des Sceaux mais permet seulement de lancer un sort (avec cooldown)|
+Certains saut et incantations se 
