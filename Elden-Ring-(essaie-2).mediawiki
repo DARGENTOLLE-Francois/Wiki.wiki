@@ -59,4 +59,4 @@ Voici les boss les plus connus :
 | Incantations || Proche des Sceaux mais permet seulement de lancer un sort (avec cooldown) 
 |}
 
-Certains saut et incantations se 
+Certains sorts et incantations sont compatibles avec les '''armes obtenus après défaite des ennemis''' permettant de rajouter des '''bonus et des compétences''' aux styles de combats
