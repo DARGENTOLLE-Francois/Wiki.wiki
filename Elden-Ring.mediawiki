@@ -60,3 +60,5 @@ Voici les boss les plus connus :
 |}
 
 Certains sorts et incantations sont compatibles avec les '''armes obtenus après défaite des ennemis''' permettant de rajouter des '''bonus et des compétences''' aux styles de combats
+
+
