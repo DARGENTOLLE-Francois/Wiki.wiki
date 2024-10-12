@@ -1,4 +1,4 @@
-== <u>'''Elden Ring '''</u> == 
+== <u>'''Elden Ring '''_TOC_</u> == 
 
 '''Elden Ring''' est un [https://fr.wikipedia.org/wiki/Jeu_vid%C3%A9o  jeu video] d'action-RPG développé par [https://fr.wikipedia.org/wiki/FromSoftware  FromSoftware] et édité par [https://fr.wikipedia.org/wiki/Bandai_Namco_Entertainment  Bandai Namco Entertainment], issu de la collaboration entre le créateur de jeux vidéo [https://fr.wikipedia.org/wiki/Hidetaka_Miyazaki Hidetaka Miyazaki] et l'écrivain [https://fr.wikipedia.org/wiki/George_R._R._Martin  George R. R. Martin]. Il sort le ''25 février 2022'' sur [https://fr.wikipedia.org/wiki/PlayStation_4  PlayStation 4], [https://fr.wikipedia.org/wiki/PlayStation_5  PlayStation 5], [https://fr.wikipedia.org/wiki/Xbox_One  Xbox One], [https://fr.wikipedia.org/wiki/Xbox_Series  Xbox Series] et [https://fr.wikipedia.org/wiki/Microsoft_Windows  Windows].
 
@@ -62,7 +62,7 @@ Voici les boss les plus connus :
 Certains sorts et incantations sont compatibles avec les '''armes obtenus après défaite des ennemis''' permettant de rajouter des '''bonus et des compétences''' aux styles de combats
 
 <u>'''Source : '''</u>
-* https://fr.wikipedia.org/wiki/Elden_Ring
-* https://www.pedagojeux.fr/comprendre-le-jeu-video/elden-ring/#:~:text=Elden%20Ring%20est%20un%20jeu,devenir%20le%20Seigneur%20d'Elden.
-* https://www.millenium.org/games/game-993/guides/guide-1901
-* https://www.millenium.org/games/game-993/guides/guide-1890
+* <u>https://fr.wikipedia.org/wiki/Elden_Ring</u>
+* <u>https://www.pedagojeux.fr/comprendre-le-jeu-video/elden-ring/#:~:text=Elden%20Ring%20est%20un%20jeu,devenir%20le%20Seigneur%20d'Elden</u>
+* <u>https://www.millenium.org/games/game-993/guides/guide-1901</u>
+* <u>https://www.millenium.org/games/game-993/guides/guide-1890</u>
