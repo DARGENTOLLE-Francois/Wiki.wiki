@@ -61,8 +61,8 @@ Voici les boss les plus connus :
 
 Certains sorts et incantations sont compatibles avec les '''armes obtenus après défaite des ennemis''' permettant de rajouter des '''bonus et des compétences''' aux styles de combats
 
-<u>'''Source :'''</u>
-# https://fr.wikipedia.org/wiki/Elden_Ring
-# https://www.pedagojeux.fr/comprendre-le-jeu-video/elden-ring/#:~:text=Elden%20Ring%20est%20un%20jeu,devenir%20le%20Seigneur%20d'Elden.
-# https://www.millenium.org/games/game-993/guides/guide-1901
-# https://www.millenium.org/games/game-993/guides/guide-1890
+<u>'''Source : '''</u>
+* https://fr.wikipedia.org/wiki/Elden_Ring
+* https://www.pedagojeux.fr/comprendre-le-jeu-video/elden-ring/#:~:text=Elden%20Ring%20est%20un%20jeu,devenir%20le%20Seigneur%20d'Elden.
+* https://www.millenium.org/games/game-993/guides/guide-1901
+* https://www.millenium.org/games/game-993/guides/guide-1890
